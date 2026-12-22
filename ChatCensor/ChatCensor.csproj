@@ -1,0 +1,25 @@
+<!--
+  Dalamud uses an MSBuild SDK that automatically wires up the TargetFramework,
+  the Dalamud / ImGui.NET / FFXIVClientStructs references, unsafe blocks, the
+  x64 platform and the DalamudPackager step for you.
+
+  IMPORTANT: the SDK version must match the Dalamud your friend has installed.
+  Set the version below to the one the current official sample plugin uses
+  (https://github.com/goatcorp/SamplePlugin  ->  SamplePlugin.csproj, first line).
+  Recent versions at time of writing: 13.x / 14.x / 15.x. If the build complains
+  about the SDK version or the plugin fails to load with an API-level mismatch,
+  this number is almost always the thing to change.
+-->
+<Project Sdk="Dalamud.NET.Sdk/13.0.0">
+
+  <PropertyGroup>
+    <Authors>YourName</Authors>
+    <Company></Company>
+    <Version>1.0.0.0</Version>
+    <Description>Censor or block words typed into FFXIV chat before they are sent.</Description>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <!-- AllowUnsafeBlocks / Platforms / TargetFramework are provided by the SDK. -->
+  </PropertyGroup>
+
+</Project>

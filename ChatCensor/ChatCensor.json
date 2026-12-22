@@ -1,0 +1,12 @@
+{
+  "Author": "YourName",
+  "Name": "Chat Censor",
+  "InternalName": "ChatCensor",
+  "Punchline": "Censor or block words you type into chat.",
+  "Description": "Intercepts your own outgoing chat messages. Each rule either replaces a matched word with other text, or blocks the whole message from being sent. Rules support whole-word, substring or regex matching, case sensitivity and per-rule enable toggles. Open the settings with /chatcensor.",
+  "RepoUrl": "",
+  "ApplicableVersion": "any",
+  "Tags": [ "chat", "filter", "censor" ],
+  "LoadRequiredState": 0,
+  "CanUnloadAsync": false
+}
