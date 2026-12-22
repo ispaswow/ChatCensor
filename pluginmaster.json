@@ -9,7 +9,7 @@
     "RepoUrl": "https://github.com/YOURUSER/ChatCensor",
     "ApplicableVersion": "any",
     "Tags": [ "chat", "filter", "censor" ],
-    "DalamudApiLevel": 12,
+    "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "IconUrl": "",
     "DownloadLinkInstall": "https://github.com/YOURUSER/ChatCensor/releases/latest/download/latest.zip",
