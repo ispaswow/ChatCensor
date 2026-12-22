@@ -12,8 +12,8 @@
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "IconUrl": "",
-    "DownloadLinkInstall": "https://github.com/YOURUSER/ChatCensor/releases/latest/download/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/YOURUSER/ChatCensor/releases/latest/download/latest.zip",
-    "DownloadLinkTesting": "https://github.com/YOURUSER/ChatCensor/releases/latest/download/latest.zip"
+    "DownloadLinkInstall": "https://github.com/ispaswow/ChatCensor/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ispaswow/ChatCensor/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/ispaswow/ChatCensor/releases/latest/download/latest.zip"
   }
 ]
