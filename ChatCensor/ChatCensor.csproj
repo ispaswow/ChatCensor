@@ -10,7 +10,7 @@
   about the SDK version or the plugin fails to load with an API-level mismatch,
   this number is almost always the thing to change.
 -->
-<Project Sdk="Dalamud.NET.Sdk/13.0.0">
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
 
   <PropertyGroup>
     <Authors>YourName</Authors>
