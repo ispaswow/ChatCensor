@@ -1,15 +1,13 @@
 name: Build
 
 on:
-  # Pushing a tag like v1.0.0 builds AND publishes a GitHub Release with latest.zip.
   push:
     tags:
       - 'v*'
-  # Lets you run a build manually from the Actions tab without publishing a release.
   workflow_dispatch:
 
 permissions:
-  contents: write   # needed so the job can create the Release
+  contents: write
 
 jobs:
   build:
@@ -21,13 +19,20 @@ jobs:
       - name: Setup .NET
         uses: actions/setup-dotnet@v4
         with:
-          # Match this to your Dalamud.NET.Sdk: recent SDKs need .NET 9; older ones need 8.
-          dotnet-version: 9.0.x
+          dotnet-version: |
+            8.0.x
+            9.0.x
+            10.0.x
+
+      - name: Download Dalamud
+        shell: pwsh
+        run: |
+          Invoke-WebRequest -Uri https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile dalamud.zip
+          Expand-Archive -Force dalamud.zip "$env:AppData\XIVLauncher\addon\Hooks\dev"
 
       - name: Build (Release)
         run: dotnet build ChatCensor/ChatCensor.csproj -c Release
 
-      # DalamudPackager produces latest.zip somewhere under bin/ — glob for it.
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
         with:
