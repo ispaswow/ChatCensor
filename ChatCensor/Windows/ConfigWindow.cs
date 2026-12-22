@@ -1,8 +1,7 @@
 using System;
 using System.Numerics;
 using Dalamud.Interface.Windowing;
-using Dalamud.Interface.Utility.Raii;
-using ImGuiNET;
+using Dalamud.Bindings.ImGui;
 
 namespace ChatCensor.Windows;
 
@@ -64,8 +63,7 @@ public sealed class ConfigWindow : Window, IDisposable
         const ImGuiTableFlags flags =
             ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.SizingStretchProp;
 
-        using var table = ImRaii.Table("##rules", 6, flags);
-        if (!table.Success)
+        if (!ImGui.BeginTable("##rules", 6, flags))
             return;
 
         ImGui.TableSetupColumn("On", ImGuiTableColumnFlags.WidthFixed, 30);
@@ -73,7 +71,7 @@ public sealed class ConfigWindow : Window, IDisposable
         ImGui.TableSetupColumn("Match", ImGuiTableColumnFlags.WidthFixed, 110);
         ImGui.TableSetupColumn("Action", ImGuiTableColumnFlags.WidthFixed, 90);
         ImGui.TableSetupColumn("Replace with", ImGuiTableColumnFlags.WidthStretch, 2);
-        ImGui.TableSetupColumn("", ImGuiTableColumnFlags.WidthFixed, 60);
+        ImGui.TableSetupColumn("##controls", ImGuiTableColumnFlags.WidthFixed, 60);
         ImGui.TableHeadersRow();
 
         CensorRule? toRemove = null;
@@ -99,7 +97,7 @@ public sealed class ConfigWindow : Window, IDisposable
             ImGui.TableNextColumn();
             var mode = (int)rule.MatchMode;
             ImGui.SetNextItemWidth(-1);
-            if (ImGui.Combo("##mode", ref mode, MatchModeLabels, MatchModeLabels.Length))
+            if (EnumCombo("##mode", MatchModeLabels, ref mode))
             {
                 rule.MatchMode = (MatchMode)mode;
                 this.config.Save();
@@ -109,7 +107,7 @@ public sealed class ConfigWindow : Window, IDisposable
             ImGui.TableNextColumn();
             var action = (int)rule.Action;
             ImGui.SetNextItemWidth(-1);
-            if (ImGui.Combo("##action", ref action, ActionLabels, ActionLabels.Length))
+            if (EnumCombo("##action", ActionLabels, ref action))
             {
                 rule.Action = (RuleAction)action;
                 this.config.Save();
@@ -140,10 +138,36 @@ public sealed class ConfigWindow : Window, IDisposable
             ImGui.PopID();
         }
 
+        ImGui.EndTable();
+
         if (toRemove is not null)
         {
             this.config.Rules.Remove(toRemove);
             this.config.Save();
         }
+    }
+
+    private static bool EnumCombo(string id, string[] labels, ref int current)
+    {
+        if (current < 0 || current >= labels.Length) current = 0;
+
+        var changed = false;
+        if (ImGui.BeginCombo(id, labels[current]))
+        {
+            for (var n = 0; n < labels.Length; n++)
+            {
+                var isSelected = current == n;
+                if (ImGui.Selectable(labels[n], isSelected))
+                {
+                    current = n;
+                    changed = true;
+                }
+                if (isSelected)
+                    ImGui.SetItemDefaultFocus();
+            }
+            ImGui.EndCombo();
+        }
+
+        return changed;
     }
 }
