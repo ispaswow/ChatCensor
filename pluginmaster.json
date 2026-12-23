@@ -1,17 +1,17 @@
 [
   {
-    "Author": "YourName",
+    "Author": "Ispas",
     "Name": "Chat Censor",
     "InternalName": "ChatCensor",
     "AssemblyVersion": "1.0.3.0",
     "Description": "Intercepts your own outgoing chat messages. Each rule either replaces a matched word with other text, or blocks the whole message from being sent. Supports whole-word, substring or regex matching, case sensitivity and per-rule toggles. Open settings with /chatcensor.",
-    "Punchline": "Censor or block words you type into chat.",
+    "Punchline": "Censor or block words you type into chat, you naughty bugger!",
     "RepoUrl": "https://github.com/ispaswow/ChatCensor",
     "ApplicableVersion": "any",
     "Tags": [ "chat", "filter", "censor" ],
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
-    "IconUrl": "",
+    "IconUrl": "https://prnt.sc/3fG45FTQYW_I",
     "DownloadLinkInstall": "https://github.com/ispaswow/ChatCensor/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/ispaswow/ChatCensor/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/ispaswow/ChatCensor/releases/latest/download/latest.zip"
