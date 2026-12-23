@@ -14,17 +14,11 @@ precedence over replacing, so a message containing a blocked word is never sent.
 Everything happens locally on your client and only affects messages you type.
 
 ---
-## Installing it for testing (dev plugin)
+## Installing it
 
-1. In-game, open the Dalamud settings: `/xlsettings` → **Experimental**.
-2. Under **Dev Plugin Locations**, add the full path to the built `ChatCensor.dll`
-   (the one under `bin\x64\Release\ChatCensor\`).
-3. Open the plugin installer `/xlplugins` → **Dev Tools** → **Installed Dev Plugins**,
-   and enable **Chat Censor**.
-
-To hand it to your friend without them building it, just send them that
-`ChatCensor.dll` + `ChatCensor.json` pair and have them point a Dev Plugin Location at
-the folder.
+1. Open plugins with `/xlplugins` and click Settings
+2. Go to the Experimental tab and add: `https://raw.githubusercontent.com/ispaswow/ChatCensor/main/pluginmaster.json` as a custom repository
+3. You should now see Chat Censor in your All Plugins list!
 
 ## Using it
 
