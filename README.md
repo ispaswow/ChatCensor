@@ -13,7 +13,6 @@ precedence over replacing, so a message containing a blocked word is never sent.
 
 Everything happens locally on your client and only affects messages you type.
 
----
 ## Installing it
 
 1. Open plugins with `/xlplugins` and click Settings
@@ -28,4 +27,3 @@ Everything happens locally on your client and only affects messages you type.
 In the window, **+ Add rule**, type the word or pattern, pick **Whole word /
 Contains / Regex**, choose **Replace** (and the replacement text) or **Block**, and
 optionally make it case-sensitive (the `Aa` checkbox). Changes save immediately.
-
