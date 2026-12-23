@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "l/riWHNEg8o=",
+  "success": true,
+  "projectFilePath": "C:\\dev\\ChatCensor\\ChatCensor\\ChatCensor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Shaun\\.nuget\\packages\\dalamudpackager\\15.0.0\\dalamudpackager.15.0.0.nupkg.sha512",
+    "C:\\Users\\Shaun\\.nuget\\packages\\dotnet.reproduciblebuilds\\1.2.39\\dotnet.reproduciblebuilds.1.2.39.nupkg.sha512",
+    "C:\\Users\\Shaun\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.16\\microsoft.netcore.app.ref.10.0.16.nupkg.sha512",
+    "C:\\Users\\Shaun\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.16\\microsoft.windowsdesktop.app.ref.10.0.16.nupkg.sha512",
+    "C:\\Users\\Shaun\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.16\\microsoft.aspnetcore.app.ref.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,9 @@
+C:\dev\ChatCensor\ChatCensor\bin\Release\ChatCensor.deps.json
+C:\dev\ChatCensor\ChatCensor\bin\Release\ChatCensor.dll
+C:\dev\ChatCensor\ChatCensor\obj\Release\ChatCensor.csproj.AssemblyReference.cache
+C:\dev\ChatCensor\ChatCensor\obj\Release\ChatCensor.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\ChatCensor\ChatCensor\obj\Release\ChatCensor.AssemblyInfoInputs.cache
+C:\dev\ChatCensor\ChatCensor\obj\Release\ChatCensor.AssemblyInfo.cs
+C:\dev\ChatCensor\ChatCensor\obj\Release\ChatCensor.csproj.CoreCompileInputs.cache
+C:\dev\ChatCensor\ChatCensor\obj\Release\ChatCensor.sourcelink.json
+C:\dev\ChatCensor\ChatCensor\obj\Release\ChatCensor.dll

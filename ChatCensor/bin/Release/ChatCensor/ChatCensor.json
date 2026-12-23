@@ -1,0 +1,21 @@
+{
+  "Author": "YourName",
+  "Name": "Chat Censor",
+  "InternalName": "ChatCensor",
+  "AssemblyVersion": "1.0.1.0",
+  "Description": "Intercepts your own outgoing chat messages. Each rule either replaces a matched word with other text, or blocks the whole message from being sent. Rules support whole-word, substring or regex matching, case sensitivity and per-rule enable toggles. Open the settings with /chatcensor.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "",
+  "Tags": [
+    "chat",
+    "filter",
+    "censor"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Censor or block words you type into chat.",
+  "AcceptsFeedback": true
+}

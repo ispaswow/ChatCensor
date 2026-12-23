@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ChatCensor/1.0.1.0": {
+        "runtime": {
+          "ChatCensor.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ChatCensor/1.0.1.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
