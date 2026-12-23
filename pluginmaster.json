@@ -6,7 +6,7 @@
     "AssemblyVersion": "1.0.1.0",
     "Description": "Intercepts your own outgoing chat messages. Each rule either replaces a matched word with other text, or blocks the whole message from being sent. Supports whole-word, substring or regex matching, case sensitivity and per-rule toggles. Open settings with /chatcensor.",
     "Punchline": "Censor or block words you type into chat.",
-    "RepoUrl": "https://github.com/YOURUSER/ChatCensor",
+    "RepoUrl": "https://github.com/ispaswow/ChatCensor",
     "ApplicableVersion": "any",
     "Tags": [ "chat", "filter", "censor" ],
     "DalamudApiLevel": 15,
